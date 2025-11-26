@@ -17,6 +17,12 @@ Environment knobs:
 - `REFRESH_INTERVAL_SECONDS` (default 300): cadence for background refresh.
 - `HTTP_TIMEOUT_SECONDS` (default 3): timeout for upstream requests.
 
+## Container
+
+```bash
+docker build -t aurora-message-search .
+docker run -p 8080:8080 aurora-message-search
+```
 
 
 ## Tests
